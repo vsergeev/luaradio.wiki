@@ -1,10 +1,8 @@
-# Project Roadmap
-
 ## Short-term
 
 What's going into the next release, what's planned for the following release, and what's on the bucket list.
 
-### Next release
+#### Next release
 
 * 0.2.0
     * Installation changes
@@ -21,7 +19,7 @@ What's going into the next release, what's planned for the following release, an
     * Block changes
         * [x] Add proper close to RtlSdrSource ([#8](../issues/8))
 
-### Following release
+#### Following release
 
 * 0.3.0
     * Installation changes
@@ -33,7 +31,7 @@ What's going into the next release, what's planned for the following release, an
     * C API changes
         * [ ] Add traceback reporting to C API ([#7](../issues/7))
 
-### Bucket list
+#### Bucket list
 
 * Blocks wanted
     * Sinks
