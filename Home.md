@@ -30,6 +30,9 @@ What's going into the next release, what's planned for the following release, an
         * [ ] BladeRFSource ([#19](../issues/19))
         * [ ] AGCBlock ([#10](../issues/10))
         * [ ] SquelchBlock ([#9](../issues/9))
+        * [x] VaricodeDecoderBlock
+    * Composite additions
+        * [x] BPSK31Receiver
     * C API changes
         * [ ] Add traceback reporting to C API ([#7](../issues/7))
 
