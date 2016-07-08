@@ -24,8 +24,6 @@ What's going into the next release, what's planned for the following release, an
 #### Following release
 
 * 0.3.0
-    * Installation changes
-        * [ ] Add Debian package and PPA ([#12](../issues/12))
     * Block additions
         * [ ] BladeRFSource ([#19](../issues/19))
         * [ ] AGCBlock ([#10](../issues/10))
@@ -35,6 +33,8 @@ What's going into the next release, what's planned for the following release, an
         * [x] BPSK31Receiver
     * C API changes
         * [ ] Add traceback reporting to C API ([#7](../issues/7))
+    * Installation changes
+        * [ ] Add Debian package and PPA ([#12](../issues/12))
 
 #### Bucket list
 
