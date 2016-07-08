@@ -2,7 +2,7 @@
 
 ## Short-term
 
-What's going into the next release, what's planned for the following release, and what's on the bucket list.
+What's going into the next release, what's planned for the following release, and what's outstanding.
 
 #### Next release
 
@@ -36,7 +36,7 @@ What's going into the next release, what's planned for the following release, an
     * Installation changes
         * [ ] Add Debian package and PPA ([#12](../issues/12))
 
-#### Bucket list
+#### Outstanding
 
 * Blocks wanted
     * Sinks
