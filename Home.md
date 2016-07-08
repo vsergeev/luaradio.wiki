@@ -11,6 +11,8 @@ What's going into the next release, what's planned for the following release, an
         * [x] Fix Mac OS X installation ([#21](../issues/21), [homebrew/#2665](https://github.com/Homebrew/homebrew-core/pull/2665))
             * [x] Fix version number scraping in Makefile to work out of the git tree
             * [x] Fix default installation paths in Makefile
+    * Documentation changes
+        * [ ] Add prerequisites to installation guide ([#25](../issues/25))
 
 * 0.2.0
     * Block additions
