@@ -12,6 +12,7 @@ What's going into the next release, what's planned for the following release, an
             * [x] Fix version number scraping in Makefile to work out of the git tree
             * [x] Fix default installation paths in Makefile
     * Documentation changes
+        * [ ] Add contributing guide `CONTRIBUTING.md` ([#24](../issues/24))
         * [ ] Add prerequisites to installation guide ([#25](../issues/25))
 
 * 0.2.0
@@ -22,7 +23,6 @@ What's going into the next release, what's planned for the following release, an
     * Block changes
         * [x] Add proper close to RtlSdrSource ([#8](../issues/8))
     * Documentation changes
-        * [ ] Add contributing guide `CONTRIBUTING.md` ([#24](../issues/24))
         * [ ] Add supported hardware document `docs/7.supported-hardware.md` ([#23](../issues/23))
 
 #### Following release
