@@ -6,24 +6,15 @@ What's going into the next release, what's planned for the following release, an
 
 #### Next release
 
-* 0.1.2
-    * Installation changes
-        * [x] Fix Mac OS X installation ([#21](../issues/21), [homebrew/#2665](https://github.com/Homebrew/homebrew-core/pull/2665))
-            * [x] Fix version number scraping in Makefile to work out of the git tree
-            * [x] Fix default installation paths in Makefile
-    * Documentation changes
-        * [x] Add contributing guide `CONTRIBUTING.md` ([#24](../issues/24))
-        * [x] Add prerequisites to installation guide ([#25](../issues/25))
-
 * 0.2.0
     * Block additions
         * [x] AirspySource ([#11](../issues/11))
         * [ ] HackRFSource ([#18](../issues/18))
-        * [ ] SDRPlaySource ([#20](../issues/20))
+        * [x] SDRPlaySource ([#20](../issues/20))
     * Block changes
         * [x] Add proper close to RtlSdrSource ([#8](../issues/8))
     * Documentation changes
-        * [ ] Add supported hardware document `docs/7.supported-hardware.md` ([#23](../issues/23))
+        * [x] Add supported hardware document `docs/7.supported-hardware.md` ([#23](../issues/23))
 
 #### Following release
 
