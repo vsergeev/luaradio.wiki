@@ -34,11 +34,18 @@ What's going into the next release, what's planned for the following release, an
 #### Outstanding
 
 * Blocks wanted
+    * Sources
+        * [ ] LimeSDRSource
     * Sinks
         * [ ] HackRFSink
         * [ ] BladeRFSink
+        * [ ] LimeSDRSink
         * [ ] Plotting sinks with better performance and better Mac OS X support.
         * [ ] Audio sink with better Mac OS X support.
+    * Composites
+        * [ ] AMModulator
+        * [ ] NBFMModulator
+        * [ ] BPSK31Modulator
     * More TBD...
 * Block changes
     * [ ] Library acceleration of SignalSource
