@@ -20,7 +20,6 @@ What's going into the next release, what's planned for the following release, an
 
 * 0.3.0
     * Block additions
-        * [ ] BladeRFSource ([#19](../issues/19))
         * [ ] AGCBlock ([#10](../issues/10))
         * [ ] SquelchBlock ([#9](../issues/9))
         * [x] VaricodeDecoderBlock
@@ -35,6 +34,7 @@ What's going into the next release, what's planned for the following release, an
 
 * Blocks wanted
     * Sources
+        * [ ] BladeRFSource ([#19](../issues/19))
         * [ ] LimeSDRSource
     * Sinks
         * [ ] HackRFSink
@@ -46,7 +46,6 @@ What's going into the next release, what's planned for the following release, an
         * [ ] AMModulator
         * [ ] NBFMModulator
         * [ ] BPSK31Modulator
-    * More TBD...
 * Block changes
     * [ ] Library acceleration of SignalSource
 * Open issues
@@ -64,6 +63,6 @@ What large infrastructure changes are planned and what is the general direction 
 
 * Infrastructure changes
     * [ ] Add API for asynchronous control messages.
-    * [ ] Investigate options for improving IPC performance on BSD platforms.
+    * [ ] Improve IPC performance on BSD platforms (investigate need first).
 
 TBD
