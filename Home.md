@@ -43,6 +43,10 @@ What's going into the next release, what's planned for the following release, an
         * [ ] BladeRFSink
         * [ ] LimeSDRSink
         * [ ] Audio sink with better Mac OS X support.
+    * Signal
+        * [ ] Polyphase FIR Decimator
+        * [ ] Polyphase FIR Interpolator
+        * [ ] FFT FIR filter
     * Composites
         * [ ] AMModulator
         * [ ] NBFMModulator
