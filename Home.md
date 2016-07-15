@@ -50,7 +50,7 @@ What's going into the next release, what's planned for the following release, an
 * Block changes
     * [ ] Library acceleration of SignalSource
 * Open issues
-    * [ ] FFI path discovery on OS X ([#13](../issues/13))
+    * [ ] FFI library paths on OS X ([#13](../issues/13))
 * Unit tests
     * [ ] Add PLLBlock unit test ([#6](../issues/6))
 * Core changes
