@@ -9,7 +9,7 @@ What's going into the next release, what's planned for the following release, an
 * 0.2.0
     * Block additions
         * [x] AirspySource ([#11](../issues/11))
-        * [ ] HackRFSource ([#18](../issues/18))
+        * [x] HackRFSource ([#18](../issues/18))
         * [x] SDRPlaySource ([#20](../issues/20))
     * Block changes
         * [x] Add proper close to RtlSdrSource ([#8](../issues/8))
@@ -36,11 +36,12 @@ What's going into the next release, what's planned for the following release, an
     * Sources
         * [ ] BladeRFSource ([#19](../issues/19))
         * [ ] LimeSDRSource
+        * [ ] PulseAudioSource
     * Sinks
+        * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support. ([#26](../issues/26))
         * [ ] HackRFSink
         * [ ] BladeRFSink
         * [ ] LimeSDRSink
-        * [ ] Plotting sinks with better performance and better Mac OS X support.
         * [ ] Audio sink with better Mac OS X support.
     * Composites
         * [ ] AMModulator
