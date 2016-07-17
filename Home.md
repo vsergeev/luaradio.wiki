@@ -35,13 +35,13 @@ What's going into the next release, what's planned for the following release, an
 * Blocks wanted
     * Sources
         * [ ] BladeRFSource ([#19](../issues/19))
-        * [ ] LimeSDRSource
+        * [ ] SoapySDRSource ([#28](../issues/28))
         * [ ] PulseAudioSource
     * Sinks
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support. ([#26](../issues/26))
         * [ ] HackRFSink
+        * [ ] SoapySDRSink ([#28](../issues/28))
         * [ ] BladeRFSink
-        * [ ] LimeSDRSink
         * [ ] Audio sink with better Mac OS X support.
     * Signal
         * [ ] Polyphase FIR Decimator
