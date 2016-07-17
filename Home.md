@@ -10,7 +10,7 @@ What's going into the next release, what's planned for the following release, an
     * Block additions
         * [x] AirspySource ([#11](../issues/11))
         * [x] HackRFSource ([#18](../issues/18))
-        * [x] SDRPlaySource ([#20](../issues/20))
+        * [x] SDRplaySource ([#20](../issues/20))
     * Block changes
         * [x] Add proper close to RtlSdrSource ([#8](../issues/8))
     * Documentation changes
@@ -34,8 +34,8 @@ What's going into the next release, what's planned for the following release, an
 
 * Blocks wanted
     * Sources
-        * [ ] BladeRFSource ([#19](../issues/19))
         * [ ] SoapySDRSource ([#28](../issues/28))
+        * [ ] BladeRFSource ([#19](../issues/19))
         * [ ] PulseAudioSource
     * Sinks
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support. ([#26](../issues/26))
