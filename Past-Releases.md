@@ -1,5 +1,15 @@
 # Past Releases
 
+* 0.2.0
+    * Block additions
+        * [x] AirspySource ([#11](../issues/11))
+        * [x] HackRFSource ([#18](../issues/18))
+        * [x] SDRplaySource ([#20](../issues/20))
+    * Block changes
+        * [x] Add proper close to RtlSdrSource ([#8](../issues/8))
+    * Documentation changes
+        * [x] Add supported hardware document `docs/7.supported-hardware.md` ([#23](../issues/23))
+
 * 0.1.2
     * Installation changes
         * [x] Fix Mac OS X installation ([#21](../issues/21), [homebrew/#2665](https://github.com/Homebrew/homebrew-core/pull/2665))
