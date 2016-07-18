@@ -65,5 +65,3 @@ What large infrastructure changes are planned and what is the general direction 
 * Infrastructure changes
     * [ ] Add API for asynchronous control messages.
     * [ ] Improve IPC performance on BSD platforms (investigate performance first).
-
-TBD
