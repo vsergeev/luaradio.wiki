@@ -21,7 +21,8 @@ What's going into the next release, what's planned for the following release, an
 #### Following release
 
 * 0.4.0
-    * TBD
+    * Block additions
+        * [ ] HackRFSink
 
 #### Outstanding
 
@@ -32,7 +33,7 @@ What's going into the next release, what's planned for the following release, an
         * [ ] PulseAudioSource
     * Sinks
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support. ([#26](../issues/26))
-        * [ ] HackRFSink
+
         * [ ] SoapySDRSink ([#28](../issues/28))
         * [ ] BladeRFSink
         * [ ] Audio sink with better Mac OS X support.
@@ -51,6 +52,7 @@ What's going into the next release, what's planned for the following release, an
 * Unit tests
     * [ ] Add PLLBlock unit test ([#6](../issues/6))
 * Core changes
+    * [ ] Improve error message when write fails to a crashed downstream block ([#30](../issues/30))
     * [ ] Prune references in running block to reduce memory footprint after fork core enhancement ([#3](../issues/3))
     * [ ] Add type validation for aliased ports in compositions core enhancement ([#4](../issues/4))
     * [ ] Add support for type copying from input to output ports in type signature core enhancement ([#5](../issues/5))
@@ -61,6 +63,6 @@ What large infrastructure changes are planned and what is the general direction 
 
 * Infrastructure changes
     * [ ] Add API for asynchronous control messages.
-    * [ ] Improve IPC performance on BSD platforms (investigate need first).
+    * [ ] Improve IPC performance on BSD platforms (investigate performance first).
 
 TBD
