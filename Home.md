@@ -45,6 +45,7 @@ What's going into the next release, what's planned for the following release, an
         * [ ] AMModulator
         * [ ] NBFMModulator
         * [ ] BPSK31Modulator
+        * [ ] AX25Transmitter
 * Block changes
     * [ ] Library acceleration of SignalSource
 * Open issues
