@@ -57,7 +57,7 @@ What's going into the next release, what's planned for the following release, an
     * [ ] Add type validation for aliased ports in compositions ([#4](../issues/4))
     * [ ] Add support for type copying from input to output ports in type signature ([#5](../issues/5))
 * Open issues
-    * [ ] Gnuplot plotting sink crashes (([#28](../issues/28)))
+    * [ ] Gnuplot plotting sink crashes ([#28](../issues/28))
     * [ ] Investigate FFI library paths on OS X ([#13](../issues/13))
 
 ## Long-term
