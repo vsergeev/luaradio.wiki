@@ -50,14 +50,15 @@ What's going into the next release, what's planned for the following release, an
         * [ ] AX25Transmitter
 * Block changes
     * [ ] Library acceleration of SignalSource
-* Open issues
-    * [ ] Investigate FFI library paths on OS X ([#13](../issues/13))
 * Unit tests
     * [ ] Add PLLBlock unit test ([#6](../issues/6))
 * Core changes
     * [ ] Prune references in running block to reduce memory footprint after fork ([#3](../issues/3))
     * [ ] Add type validation for aliased ports in compositions ([#4](../issues/4))
     * [ ] Add support for type copying from input to output ports in type signature ([#5](../issues/5))
+* Open issues
+    * [ ] Gnuplot plotting sink crashes (([#28](../issues/28)))
+    * [ ] Investigate FFI library paths on OS X ([#13](../issues/13))
 
 ## Long-term
 
