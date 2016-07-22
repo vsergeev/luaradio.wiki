@@ -36,7 +36,7 @@ What's going into the next release, what's planned for the following release, an
     * Sources
         * [ ] BladeRFSource ([#19](../issues/19))
     * Sinks
-        * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support. ([#26](../issues/26))
+        * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
         * [ ] BladeRFSink
         * [ ] Mac OS X audio sink.
     * Signal
@@ -66,7 +66,7 @@ What large infrastructure changes are planned and what is the general direction 
 
 * 1.0.0
     * Core changes
-        * [ ] Add API for asynchronous control messages.
+        * [ ] Add API for asynchronous control messages
 
 * Core changes
-    * [ ] Improve IPC performance on BSD platforms (investigate performance first).
+    * [ ] Improve IPC performance on BSD platforms (investigate performance first)
