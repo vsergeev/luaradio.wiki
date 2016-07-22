@@ -40,6 +40,7 @@ What's going into the next release, what's planned for the following release, an
         * [ ] BladeRFSink
         * [ ] Mac OS X audio sink.
     * Signal
+        * [ ] CTCSS Squelch
         * [ ] Polyphase FIR Decimator
         * [ ] Polyphase FIR Interpolator
     * Composites
