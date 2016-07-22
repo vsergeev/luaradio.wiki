@@ -22,25 +22,26 @@ What's going into the next release, what's planned for the following release, an
 
 * 0.4.0
     * Block additions
+        * [ ] PulseAudioSource
         * [ ] HackRFSink
+        * [ ] SoapySDRSource ([#28](../issues/28))
+        * [ ] SoapySDRSink ([#28](../issues/28))
+        * [ ] FFT FIR filter
+    * Core changes
+        * [ ] Improve error message when write fails to a crashed downstream block ([#30](../issues/30))
 
 #### Outstanding
 
 * Blocks wanted
     * Sources
-        * [ ] SoapySDRSource ([#28](../issues/28))
         * [ ] BladeRFSource ([#19](../issues/19))
-        * [ ] PulseAudioSource
     * Sinks
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support. ([#26](../issues/26))
-
-        * [ ] SoapySDRSink ([#28](../issues/28))
         * [ ] BladeRFSink
-        * [ ] Audio sink with better Mac OS X support.
+        * [ ] Mac OS X audio sink.
     * Signal
         * [ ] Polyphase FIR Decimator
         * [ ] Polyphase FIR Interpolator
-        * [ ] FFT FIR filter
     * Composites
         * [ ] AMModulator
         * [ ] NBFMModulator
@@ -49,11 +50,10 @@ What's going into the next release, what's planned for the following release, an
 * Block changes
     * [ ] Library acceleration of SignalSource
 * Open issues
-    * [ ] FFI library paths on OS X ([#13](../issues/13))
+    * [ ] Investigate FFI library paths on OS X ([#13](../issues/13))
 * Unit tests
     * [ ] Add PLLBlock unit test ([#6](../issues/6))
 * Core changes
-    * [ ] Improve error message when write fails to a crashed downstream block ([#30](../issues/30))
     * [ ] Prune references in running block to reduce memory footprint after fork core enhancement ([#3](../issues/3))
     * [ ] Add type validation for aliased ports in compositions core enhancement ([#4](../issues/4))
     * [ ] Add support for type copying from input to output ports in type signature core enhancement ([#5](../issues/5))
@@ -62,6 +62,9 @@ What's going into the next release, what's planned for the following release, an
 
 What large infrastructure changes are planned and what is the general direction of the project.
 
-* Infrastructure changes
-    * [ ] Add API for asynchronous control messages.
+* 1.0.0
+    * Core changes
+        * [ ] Add API for asynchronous control messages.
+
+* Core changes
     * [ ] Improve IPC performance on BSD platforms (investigate performance first).
