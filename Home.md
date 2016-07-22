@@ -43,10 +43,15 @@ What's going into the next release, what's planned for the following release, an
         * [ ] CTCSS Squelch
         * [ ] Polyphase FIR Decimator
         * [ ] Polyphase FIR Interpolator
-    * Composites
+    * Modulators/Demodulators
         * [ ] AMModulator
         * [ ] NBFMModulator
-        * [ ] BPSK31Modulator
+        * [ ] ASKModulator (option for OOK)
+        * [ ] FSKModulator (options for MFSK, CPFSK, MSK, GMSK)
+        * [ ] QAMModulator
+        * [ ] PSKModulator
+    * Transmitter/Receiver Composites
+        * [ ] BPSK31Transmitter
         * [ ] AX25Transmitter
 * Block changes
     * [ ] Library acceleration of SignalSource
