@@ -34,14 +34,20 @@ What's going into the next release, what's planned for the following release, an
 
 * Blocks wanted
     * Sources
-        * [ ] BladeRFSource ([#19](../issues/19))
         * [ ] LFSRRandomSource
-        * [ ] Network sources
+        * Hardware SDR Sources
+            * [ ] BladeRFSource ([#19](../issues/19))
+        * Network sources
+             * [ ] RawTCPSource
+             * [ ] NanomsgSource
     * Sinks
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
-        * [ ] BladeRFSink
         * [ ] Mac OS X audio sink
-        * [ ] Network sinks
+        * Hardware SDR sinks
+            * [ ] BladeRFSink
+        * Network sinks
+             * [ ] RawTCPSink
+             * [ ] NanomsgSink
     * Signal
         * [ ] CTCSS Squelch
         * [ ] Polyphase FIR Decimator
