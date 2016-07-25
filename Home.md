@@ -9,7 +9,7 @@ What's going into the next release, what's planned for the following release, an
 * 0.3.0
     * Block additions
         * [ ] AGCBlock ([#10](../issues/10))
-        * [ ] SquelchBlock ([#9](../issues/9))
+        * [x] SquelchBlock ([#9](../issues/9))
         * [x] VaricodeDecoderBlock
     * Composite additions
         * [x] BPSK31Receiver
@@ -36,10 +36,12 @@ What's going into the next release, what's planned for the following release, an
     * Sources
         * [ ] BladeRFSource ([#19](../issues/19))
         * [ ] LFSRRandomSource
+        * [ ] Network sources
     * Sinks
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
         * [ ] BladeRFSink
-        * [ ] Mac OS X audio sink.
+        * [ ] Mac OS X audio sink
+        * [ ] Network sinks
     * Signal
         * [ ] CTCSS Squelch
         * [ ] Polyphase FIR Decimator
