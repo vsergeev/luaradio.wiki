@@ -8,7 +8,7 @@ What's going into the next release, what's planned for the following release, an
 
 * 0.3.0
     * Block additions
-        * [ ] AGCBlock ([#10](../issues/10))
+        * [x] AGCBlock ([#10](../issues/10))
         * [x] SquelchBlock ([#9](../issues/9))
         * [x] VaricodeDecoderBlock
     * Composite additions
