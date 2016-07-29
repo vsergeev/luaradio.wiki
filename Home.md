@@ -27,6 +27,7 @@ What's going into the next release, what's planned for the following release, an
         * [ ] LFSRRandomSource
         * Hardware SDR Sources
             * [ ] BladeRFSource ([#19](../issues/19))
+            * [ ] UHDSource
         * Network sources
              * [ ] RawTCPSource
              * [ ] NanomsgSource
@@ -36,6 +37,7 @@ What's going into the next release, what's planned for the following release, an
         * Hardware SDR sinks
             * [ ] SoapySDRSink ([#28](../issues/28))
             * [ ] BladeRFSink
+            * [ ] UHDSink
         * Network sinks
              * [ ] RawTCPSink
              * [ ] NanomsgSink
