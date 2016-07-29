@@ -8,10 +8,10 @@ What's going into the next release, what's planned for the following release, an
 
 * 0.4.0
     * Block additions
-        * [ ] PulseAudioSource
-        * [ ] HackRFSink
+        * [ ] PulseAudioSource ([#32](../issues/32))
+        * [ ] HackRFSink ([#33](../issues/33))
         * [ ] SoapySDRSource ([#28](../issues/28))
-        * [ ] FFT FIR filter
+        * [ ] FFT FIR filter ([#34](../issues/34))
     * Core changes
         * [ ] Improve error message when write fails to a crashed downstream block ([#30](../issues/30))
 
