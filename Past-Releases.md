@@ -1,5 +1,17 @@
 # Past Releases
 
+* 0.3.0
+    * Block additions
+        * [x] AGCBlock ([#10](../issues/10))
+        * [x] SquelchBlock ([#9](../issues/9))
+        * [x] VaricodeDecoderBlock
+    * Composite additions
+        * [x] BPSK31Receiver
+    * C API changes
+        * [x] Add traceback reporting to C API ([#7](../issues/7))
+    * Installation changes
+        * [x] Add Debian package and PPA ([#12](../issues/12))
+
 * 0.2.0
     * Block additions
         * [x] AirspySource ([#11](../issues/11))
