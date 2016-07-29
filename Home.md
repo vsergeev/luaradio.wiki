@@ -6,29 +6,19 @@ What's going into the next release, what's planned for the following release, an
 
 #### Next release
 
-* 0.3.0
-    * Block additions
-        * [x] AGCBlock ([#10](../issues/10))
-        * [x] SquelchBlock ([#9](../issues/9))
-        * [x] VaricodeDecoderBlock
-    * Composite additions
-        * [x] BPSK31Receiver
-    * C API changes
-        * [ ] Add traceback reporting to C API ([#7](../issues/7))
-    * Installation changes
-        * [ ] Add Debian package and PPA ([#12](../issues/12))
-
-#### Following release
-
 * 0.4.0
     * Block additions
         * [ ] PulseAudioSource
         * [ ] HackRFSink
         * [ ] SoapySDRSource ([#28](../issues/28))
-        * [ ] SoapySDRSink ([#28](../issues/28))
         * [ ] FFT FIR filter
     * Core changes
         * [ ] Improve error message when write fails to a crashed downstream block ([#30](../issues/30))
+
+#### Following release
+
+* 0.5.0
+    * TBD
 
 #### Outstanding
 
@@ -44,6 +34,7 @@ What's going into the next release, what's planned for the following release, an
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
         * [ ] Mac OS X audio sink
         * Hardware SDR sinks
+            * [ ] SoapySDRSink ([#28](../issues/28))
             * [ ] BladeRFSink
         * Network sinks
              * [ ] RawTCPSink
