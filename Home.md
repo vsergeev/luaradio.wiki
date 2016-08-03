@@ -62,6 +62,7 @@ What's going into the next release, what's planned for the following release, an
 * Unit tests
     * [ ] Add PLLBlock unit test ([#6](../issues/6))
 * Core changes
+    * [ ] Add support for cleanup() for source blocks ([#35](../issues/35))
     * [ ] Prune references in running block to reduce memory footprint after fork ([#3](../issues/3))
     * [ ] Add type validation for aliased ports in compositions ([#4](../issues/4))
     * [ ] Add support for type copying from input to output ports in type signature ([#5](../issues/5))
