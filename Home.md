@@ -8,9 +8,9 @@ What's going into the next release, what's planned for the following release, an
 
 * 0.4.0
     * Block additions
-        * [ ] PulseAudioSource ([#32](../issues/32))
-        * [ ] DeinterleaveBlock
-        * [ ] InterleaveBlock
+        * [x] PulseAudioSource ([#32](../issues/32))
+        * [x] DeinterleaveBlock
+        * [x] InterleaveBlock
         * [ ] HackRFSink ([#33](../issues/33))
         * [ ] SoapySDRSource ([#28](../issues/28))
         * [ ] FFT FIR filter ([#34](../issues/34))
