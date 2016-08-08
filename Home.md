@@ -15,7 +15,7 @@ What's going into the next release, what's planned for the following release, an
         * [ ] SoapySDRSource ([#28](../issues/28))
         * [ ] FFT FIR filter ([#34](../issues/34))
     * Core changes
-        * [ ] Improve error message when write fails to a crashed downstream block ([#30](../issues/30))
+        * [x] Improve error message when write fails to a crashed downstream block ([#30](../issues/30))
 
 #### Following release
 
