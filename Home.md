@@ -13,6 +13,7 @@ What's going into the next release, what's planned for the following release, an
         * [x] InterleaveBlock
         * [x] HackRFSink ([#33](../issues/33))
         * [ ] SoapySDRSource ([#28](../issues/28))
+        * [ ] SoapySDRSink ([#28](../issues/28))
         * [ ] FFT FIR filter ([#34](../issues/34))
     * Core changes
         * [x] Improve error message when write fails to a crashed downstream block ([#30](../issues/30))
@@ -20,7 +21,9 @@ What's going into the next release, what's planned for the following release, an
 #### Following release
 
 * 0.5.0
-    * TBD
+    * Block additions
+        * [ ] IQTCPSource
+        * [ ] IQTCPSink
 
 #### Outstanding
 
@@ -34,17 +37,14 @@ What's going into the next release, what's planned for the following release, an
             * [ ] BladeRFSource ([#19](../issues/19))
             * [ ] UHDSource
         * Network sources
-             * [ ] RawTCPSource
              * [ ] NanomsgSource
     * Sinks
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
         * [ ] Mac OS X audio sink
         * Hardware SDR sinks
-            * [ ] SoapySDRSink ([#28](../issues/28))
             * [ ] BladeRFSink
             * [ ] UHDSink
         * Network sinks
-             * [ ] RawTCPSink
              * [ ] NanomsgSink
     * Signal
         * [ ] CTCSS Squelch
