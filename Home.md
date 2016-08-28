@@ -24,6 +24,8 @@ What's going into the next release, what's planned for the following release, an
     * Block additions
         * [ ] IQTCPSource
         * [ ] IQTCPSink
+    * Block changes
+        * [ ] Library acceleration of SignalSource
     * Core changes
         * [ ] Add support for cleanup() for source blocks ([#35](../issues/35))
 
@@ -63,7 +65,6 @@ What's going into the next release, what's planned for the following release, an
         * [ ] BPSK31Transmitter
         * [ ] AX25Transmitter
 * Block changes
-    * [ ] Library acceleration of SignalSource
 * Unit tests
     * [ ] Add PLLBlock unit test ([#6](../issues/6))
 * Core changes
