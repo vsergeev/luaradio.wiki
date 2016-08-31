@@ -6,20 +6,6 @@ What's going into the next release, what's planned for the following release, an
 
 #### Next release
 
-* 0.4.0
-    * Block additions
-        * [x] PulseAudioSource ([#32](../issues/32))
-        * [x] DeinterleaveBlock
-        * [x] InterleaveBlock
-        * [x] HackRFSink ([#33](../issues/33))
-        * [x] SoapySDRSource ([#28](../issues/28))
-        * [x] SoapySDRSink ([#28](../issues/28))
-        * [x] FFT FIR filter ([#34](../issues/34))
-    * Core changes
-        * [x] Improve error message when write fails to a crashed downstream block ([#30](../issues/30))
-
-#### Following release
-
 * 0.5.0
     * Block additions
         * [ ] IQTCPSource
@@ -28,6 +14,10 @@ What's going into the next release, what's planned for the following release, an
         * [ ] Library acceleration of SignalSource
     * Core changes
         * [ ] Add support for cleanup() for source blocks ([#35](../issues/35))
+
+#### Following release
+
+TBD
 
 #### Outstanding
 
