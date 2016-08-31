@@ -1,5 +1,17 @@
 # Past Releases
 
+* 0.4.0
+    * Block additions
+        * [x] PulseAudioSource ([#32](../issues/32))
+        * [x] DeinterleaveBlock
+        * [x] InterleaveBlock
+        * [x] HackRFSink ([#33](../issues/33))
+        * [x] SoapySDRSource ([#28](../issues/28))
+        * [x] SoapySDRSink ([#28](../issues/28))
+        * [x] FFT FIR filter ([#34](../issues/34))
+    * Core changes
+        * [x] Improve error message when write fails to a crashed downstream block ([#30](../issues/30))
+
 * 0.3.0
     * Block additions
         * [x] AGCBlock ([#10](../issues/10))
