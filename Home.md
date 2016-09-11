@@ -8,8 +8,8 @@ What's going into the next release, what's planned for the following release, an
 
 * 0.5.0
     * Block additions
-        * [ ] IQTCPSource
-        * [ ] IQTCPSink
+        * [ ] TCPSource
+        * [ ] TCPSink
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
     * Block changes
         * [ ] Library acceleration of SignalSource
