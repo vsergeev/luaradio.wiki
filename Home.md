@@ -26,19 +26,16 @@ TBD
     * [ ] Gnuplot plotting sink crashes ([#26](../issues/26))
     * [ ] Investigate FFI library paths on OS X ([#13](../issues/13))
 * Blocks wanted
-    * Sources
+    * Sources/Sinks
         * [ ] LFSRRandomSource
-        * Hardware SDR Sources
+        * [ ] Mac OS X audio sink
+        * Hardware SDR
             * [ ] BladeRFSource ([#19](../issues/19))
+            * [ ] BladeRFSink
             * [ ] UHDSource
+            * [ ] UHDSink
         * Network sources
              * [ ] NanomsgSource
-    * Sinks
-        * [ ] Mac OS X audio sink
-        * Hardware SDR sinks
-            * [ ] BladeRFSink
-            * [ ] UHDSink
-        * Network sinks
              * [ ] NanomsgSink
     * Signal
         * [ ] CTCSS Squelch
