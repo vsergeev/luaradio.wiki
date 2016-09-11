@@ -10,6 +10,7 @@ What's going into the next release, what's planned for the following release, an
     * Block additions
         * [ ] IQTCPSource
         * [ ] IQTCPSink
+        * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
     * Block changes
         * [ ] Library acceleration of SignalSource
     * Core changes
@@ -33,7 +34,6 @@ TBD
         * Network sources
              * [ ] NanomsgSource
     * Sinks
-        * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
         * [ ] Mac OS X audio sink
         * Hardware SDR sinks
             * [ ] BladeRFSink
