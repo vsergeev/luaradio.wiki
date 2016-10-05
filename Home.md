@@ -10,15 +10,18 @@ What's going into the next release, what's planned for the following release, an
     * Block additions
         * [ ] TCPSource
         * [ ] TCPSink
-        * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
-    * Block changes
-        * [ ] Library acceleration of SignalSource
+        * [ ] UHDSource
+        * [ ] UHDSink
     * Core changes
         * [ ] Add support for cleanup() for source blocks ([#35](../issues/35))
 
 #### Following release
 
-TBD
+* 0.5.0
+    * Block additions
+        * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
+    * Block changes
+        * [ ] Library acceleration of SignalSource
 
 #### Outstanding
 
@@ -32,8 +35,6 @@ TBD
         * Hardware SDR
             * [ ] BladeRFSource ([#19](../issues/19))
             * [ ] BladeRFSink
-            * [ ] UHDSource
-            * [ ] UHDSink
         * Network sources
              * [ ] NanomsgSource
              * [ ] NanomsgSink
