@@ -17,7 +17,7 @@ What's going into the next release, what's planned for the following release, an
 
 #### Following release
 
-* 0.5.0
+* 0.6.0
     * Block additions
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
     * Block changes
