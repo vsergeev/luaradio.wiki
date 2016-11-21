@@ -6,18 +6,16 @@ What's going into the next release, what's planned for the following release, an
 
 #### Next release
 
-* 0.5.0
+* 0.6.0
     * Block additions
         * [ ] TCPSource
         * [ ] TCPSink
-        * [ ] UHDSource
-        * [ ] UHDSink
     * Core changes
         * [ ] Add support for cleanup() for source blocks ([#35](../issues/35))
 
 #### Following release
 
-* 0.6.0
+* 0.7.0
     * Block additions
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
     * Block changes
