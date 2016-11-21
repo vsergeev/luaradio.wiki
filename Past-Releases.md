@@ -1,5 +1,10 @@
 # Past Releases
 
+* 0.5.0
+    * Block additions
+        * [x] UHDSource
+        * [x] UHDSink
+
 * 0.4.0
     * Block additions
         * [x] PulseAudioSource ([#32](../issues/32))
