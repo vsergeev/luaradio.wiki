@@ -40,10 +40,15 @@ TBD
         * [ ] AX25Transmitter
 * Block changes
     * [ ] Library acceleration of SignalSource
+    * [ ] Clean up `ffi.new()` from `process()` in PulseAudioSource/Sink, SDRplaySource/Sink, SoapySDRSource/Sink, UHDSource/Sink
 * Unit tests
+    * [ ] Improve failure reporting in testing jigs
     * [ ] Add PLLBlock unit test ([#6](../issues/6))
 * Core changes
     * [ ] Add support for cleanup() for source blocks ([#35](../issues/35))
+    * [ ] Add support for controlling multiple flow graphs under one parent process
+    * [ ] Clean up `ffi.new()` from `pipe.read_synchronous()`
+    * [ ] Clean up `ffi.typeof()` from critical paths in pipe and run
     * [ ] Prune references in running block to reduce memory footprint after fork ([#3](../issues/3))
     * [ ] Add type validation for aliased ports in compositions ([#4](../issues/4))
     * [ ] Add support for type copying from input to output ports in type signature ([#5](../issues/5))
