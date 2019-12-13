@@ -2,24 +2,11 @@
 
 ## Short-term
 
-What's going into the next release, what's planned for the following release, and what's outstanding.
+What's going into the next release and what's outstanding.
 
 #### Next release
 
-* 0.6.0
-    * Block additions
-        * [ ] TCPSource
-        * [ ] TCPSink
-    * Core changes
-        * [ ] Add support for cleanup() for source blocks ([#35](../issues/35))
-
-#### Following release
-
-* 0.7.0
-    * Block additions
-        * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
-    * Block changes
-        * [ ] Library acceleration of SignalSource
+TBD
 
 #### Outstanding
 
@@ -28,6 +15,7 @@ What's going into the next release, what's planned for the following release, an
     * [ ] Investigate FFI library paths on OS X ([#13](../issues/13))
 * Blocks wanted
     * Sources/Sinks
+        * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
         * [ ] LFSRRandomSource
         * [ ] Mac OS X audio sink
         * Hardware SDR
@@ -51,9 +39,11 @@ What's going into the next release, what's planned for the following release, an
         * [ ] BPSK31Transmitter
         * [ ] AX25Transmitter
 * Block changes
+    * [ ] Library acceleration of SignalSource
 * Unit tests
     * [ ] Add PLLBlock unit test ([#6](../issues/6))
 * Core changes
+        * [ ] Add support for cleanup() for source blocks ([#35](../issues/35))
     * [ ] Prune references in running block to reduce memory footprint after fork ([#3](../issues/3))
     * [ ] Add type validation for aliased ports in compositions ([#4](../issues/4))
     * [ ] Add support for type copying from input to output ports in type signature ([#5](../issues/5))
