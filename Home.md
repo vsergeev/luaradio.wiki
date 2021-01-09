@@ -1,34 +1,51 @@
 # Project Roadmap
 
-## Short-term
+### Next release (0.10.0)
 
-What's going into the next release and what's outstanding.
+* Block Improvements
+    * [ ] Add support for v3 SDRplay API to SDRplaySource
+    * [ ] Refactor HackRFSink to use PipeMux
+    * [ ] Refactor ThrottleBlock to use PipeMux
+* Core Improvements
+   * [ ] Built-in application framework
+* Applications
+    * [ ] nbfm_receiver
+    * [ ] am_receiver (option for envelope/synchronous)
+    * [ ] wbfm_receiver (option for stereo/mono)
+    * [ ] ssb_receiver
+    * [ ] rds_receiver
+    * [ ] ax25_receiver
+    * [ ] pocsag_receiver
+    * [ ] iq_converter
 
-#### Next release
+### Next next release (0.11.0)
 
-* Core changes
-    * [ ] Add support for cleanup() for source blocks ([#35](../issues/35))
-    * [ ] Prune references in running block to reduce memory footprint after fork ([#3](../issues/3))
-    * [ ] Add type validation for aliased ports in compositions ([#4](../issues/4))
-    * [ ] Add support for type copying from input to output ports in type signature ([#5](../issues/5))
-* Blocks
-    * Sources/Sinks
-        * Hardware SDR
-            * [ ] BladeRFSource ([#19](../issues/19))
-            * [ ] BladeRFSink
+* Core Improvements
+    * [ ] Asynchronous control API ([#40](../issues/40))
 
-#### Outstanding
+### Outstanding
 
 * Open issues
-    * [ ] Gnuplot plotting sink crashes ([#26](../issues/26))
+    * [ ] Gnuplot plotting sink crashes ([#26](../issues/26)) and performance ([#52](../issues/52))
+* Core Improvements
+    * [ ] Bounds checking for vectors ([#41](../issues/41))
+    * [ ] Prune references in running block to reduce memory footprint after fork ([#3](../issues/3))
+* Block Improvements
+    * [ ] Library acceleration of SignalSource
+    * [ ] Clean up `ffi.new()` from `process()` in PulseAudioSource/Sink, SDRplaySource/Sink, SoapySDRSource/Sink, UHDSource/Sink
+* Unit test Improvements
+    * [ ] Improve failure reporting in testing jigs
+
 * Blocks wanted
     * Sources/Sinks
         * [ ] :exclamation: Plotting sinks with better stability, performance, and Mac OS X support ([#26](../issues/26))
         * [ ] LFSRRandomSource
         * [ ] Mac OS X audio sink
-        * Network sources
-             * [ ] NanomsgSource
-             * [ ] NanomsgSink
+    * Network sources
+        * [ ] NanomsgSource
+        * [ ] NanomsgSink
+        * [ ] ZeroMQSource
+        * [ ] ZeroMQSink
     * Signal
         * [ ] CTCSS Squelch
         * [ ] Polyphase FIR Decimator
@@ -38,28 +55,7 @@ What's going into the next release and what's outstanding.
         * [ ] NBFMModulator
         * [ ] ASKModulator (option for OOK)
         * [ ] FSKModulator (options for MFSK, CPFSK, MSK, GMSK)
-        * [ ] QAMModulator
         * [ ] PSKModulator
     * Transmitter/Receiver Composites
         * [ ] BPSK31Transmitter
         * [ ] AX25Transmitter
-* Block changes
-    * [ ] Library acceleration of SignalSource
-    * [ ] Clean up `ffi.new()` from `process()` in PulseAudioSource/Sink, SDRplaySource/Sink, SoapySDRSource/Sink, UHDSource/Sink
-* Unit tests
-    * [ ] Improve failure reporting in testing jigs
-* Core changes
-    * [ ] Add support for controlling multiple flow graphs under one parent process
-    * [ ] Clean up `ffi.new()` from `pipe.read_synchronous()`
-    * [ ] Clean up `ffi.typeof()` from critical paths in pipe and run
-
-## Long-term
-
-What large infrastructure changes are planned and what is the general direction of the project.
-
-* 1.0.0
-    * Core changes
-        * [ ] Add API for asynchronous control messages
-
-* Core changes
-    * [ ] Improve IPC performance on BSD platforms (investigate performance first)
