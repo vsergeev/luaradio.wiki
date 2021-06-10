@@ -1,24 +1,6 @@
 # Project Roadmap
 
-### Next release (0.10.0)
-
-* Block Improvements
-    * [ ] Add support for v3 SDRplay API to SDRplaySource
-    * [ ] Refactor HackRFSink to use PipeMux
-    * [ ] Refactor ThrottleBlock to use PipeMux
-* Core Improvements
-   * [ ] Built-in application framework
-* Applications
-    * [ ] nbfm_receiver
-    * [ ] am_receiver (option for envelope/synchronous)
-    * [ ] wbfm_receiver (option for stereo/mono)
-    * [ ] ssb_receiver
-    * [ ] rds_receiver
-    * [ ] ax25_receiver
-    * [ ] pocsag_receiver
-    * [ ] iq_converter
-
-### Next next release (0.11.0)
+### Next release (0.11.0)
 
 * Core Improvements
     * [ ] Asynchronous control API ([#40](../issues/40))
