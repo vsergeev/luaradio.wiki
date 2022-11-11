@@ -1,6 +1,6 @@
 # Project Roadmap
 
-### Next release (0.11.0)
+### Next release (0.12.0)
 
 * Core Improvements
     * [ ] Asynchronous control API ([#40](../issues/40))
